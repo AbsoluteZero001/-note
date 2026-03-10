@@ -1,3 +1,6 @@
+# Gobuster 目录爆破学习笔记
+
+
 一：环境准备
 ![alt text](image.png)
 使用gobuster -h指令查看版本
